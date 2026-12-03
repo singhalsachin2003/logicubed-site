@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://logicubed.groundlearn.com/sitemap.xml
