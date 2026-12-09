@@ -162,6 +162,10 @@ footer{padding:44px 0 56px;color:var(--muted);font-size:14px}
 .foot a:hover{color:var(--indigo)}
 footer p{margin:0 0 8px;max-width:62em}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn-sun:hover{transform:none}}
+.soon{scroll-margin-top:90px}
+.qrcard{display:none;align-items:center;gap:14px;margin-top:18px;background:#fff;color:#16201B;border-radius:16px;padding:10px 18px 10px 10px;text-decoration:none;font:700 13px/1.35 var(--sans);width:max-content}
+.qrcard img{width:92px;height:92px;display:block}
+@media (min-width:900px){.qrcard{display:flex}}
 </style>
 </head>
 <body>
@@ -203,7 +207,8 @@ footer p{margin:0 0 8px;max-width:62em}
           <span class="two"><small>Android</small>Tell me when it's on Google Play</span>
         </a>
       </div>
-      <p class="soon">Free to download, with every lesson, test and replay free. No account and no sign-up. The Android app is in testing and coming soon to Google Play.</p>
+      <p class="soon" id="android">Free to download, with every lesson, test and replay free. No account and no sign-up. The Android app is in testing and coming soon to Google Play.</p>
+      <a class="qrcard" href="https://groundlearn.com/get/logicubed/"><img src="/img/qr-get.svg" width="92" height="92" alt="QR code: scan to download LogiCubed on iPhone or Android"><span>Scan to download<br>on iPhone or Android</span></a>
     </div>
     <div class="phone"><img src="/img/6-home.webp" width="540" height="1146" alt="LogiCubed home screen with the daily challenge, mock test, speed round and the Arrangement Island chapters" loading="eager"></div>
   </div>
@@ -343,6 +348,9 @@ footer p{margin:0 0 8px;max-width:62em}
   <div class="wrap">
     <ul class="foot">
       <li><a href="https://groundlearn.com/">GroundLearn</a></li>
+      <li><a href="https://cornerstone.groundlearn.com/">Cornerstone</a></li>
+      <li><a href="https://otclearn.groundlearn.com/">OTC Learn</a></li>
+      <li><a href="https://curioisland.groundlearn.com/">Curio Island</a></li>
       <li><a href="https://groundlearn.com/logicubed/privacy/">LogiCubed privacy</a></li>
       <li><a href="#help">Help</a></li>
       <li><a href="https://www.youtube.com/@GroundLearn">GroundLearn on YouTube</a></li>
