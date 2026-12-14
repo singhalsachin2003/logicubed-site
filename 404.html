@@ -1,1 +1,16 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/"><title>LogiCubed</title><a href="/">Go to LogiCubed</a>
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>LogiCubed</title>
+<script>
+// GitHub Pages has no routing, so /q/<chapter>/<seed>/ (challenge links shared from the app)
+// lands here and is forwarded to /q/, which rebuilds the question from the seed.
+(function () {
+  var m = location.pathname.match(/^\/q\/([a-z-]+)\/(\d+)\/?$/);
+  var to = '/';
+  if (m) {
+    var qs = new URLSearchParams(location.search);
+    qs.set('c', m[1]); qs.set('s', m[2]);
+    to = '/q/?' + qs.toString();
+  }
+  location.replace(to);
+})();
+</script>
+<a href="/">Go to LogiCubed</a>

@@ -1,2 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://logicubed.groundlearn.com/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://logicubed.groundlearn.com/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/direction-sense/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/blood-relations/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/ranking-order/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/seating-arrangement/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/puzzles/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/clocks/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/calendars/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/alphabet-test/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/coding-decoding/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/analogy/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/classification/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/series/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/math-operations/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/inequalities/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/syllogisms/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/venn-diagrams/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/data-sufficiency/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/input-output/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/assumptions/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/conclusions/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/arguments-action/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/cause-effect/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/critical-reasoning/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/cubes/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/dice/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/paper-folding/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/mirror-water/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/figure-series/</loc></url>
+  <url><loc>https://logicubed.groundlearn.com/practice/visual-detection/</loc></url>
+</urlset>
