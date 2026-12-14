@@ -105,7 +105,7 @@
           if (m.note) split.appendChild(el('p', { text: m.note }));
           if (m.atStep > 0) split.appendChild(stepsList(q.solutionSteps.slice(0, m.atStep), 0, 'steps same'));
           if (m.altSteps && m.altSteps.length) split.appendChild(stepsList(m.altSteps, m.atStep, 'steps alt'));
-          split.appendChild(el('a', { class: 'replay', href: opts.appHref || challengeUrl(q.chapterId, q.seed, q.difficulty, true), text: 'Step through your mistake in the app →' }));
+          split.appendChild(el('a', { class: 'replay', href: opts.appHref || challengeUrl(q.chapterId, q.seed, q.difficulty, true), text: 'Step through your mistake in the app' }));
           out.appendChild(split);
         }
         out.appendChild(el('p', { class: 'k2', text: 'Worked solution' }));
@@ -182,8 +182,8 @@
       return;
     }
     if (!readsAsText(q)) {
-      root.appendChild(el('p', { class: 'k', text: meta.title }));
       root.appendChild(el('h1', { text: 'This one is a figure' }));
+      root.appendChild(el('p', { class: 'meta', text: meta.title }));
       root.appendChild(el('p', { class: 'lede', text: 'It needs the pictures, so open it in the LogiCubed app.' }));
       root.appendChild(el('p', { class: 'btns' }, [
         el('a', { class: 'btn btn-sun', href: appHref, text: 'Open in LogiCubed' }),
@@ -193,8 +193,8 @@
     }
     document.title = meta.title + ' challenge | LogiCubed';
     var mine = p.get('m') === '1';
-    root.appendChild(el('p', { class: 'k', text: (mine ? 'Your question · ' : 'A friend challenged you · ') + meta.title }));
     root.appendChild(el('h1', { text: mine ? 'Step through it in the app' : 'Can you solve it?' }));
+    root.appendChild(el('p', { class: 'meta', text: (mine ? 'Your question, ' : 'A friend challenged you, ') + meta.title }));
     var after = el('div', { class: 'cta-after', hidden: '' });
     root.appendChild(card(q, 1, function () { after.hidden = false; }, { appHref: appHref }));
     after.appendChild(el('p', { text: 'Send one back, or step through your answer, in the LogiCubed app.' }));
