@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>LogiCubed: logical reasoning you can see | GroundLearn</title>
 <meta name="description" content="LogiCubed teaches logical reasoning with scenes you can touch: 29 chapters, fresh practice questions at three levels, and a replay of your own mistakes. For placement, bank, SSC and MBA exam prep.">
@@ -52,8 +52,7 @@
         <p class="trust"><span class="sp">Word City</span><span class="sp">Arrangement Island</span><span class="sp">Logic Lab</span><span class="sp">Shape Galaxy</span></p>
       </div>
       <div class="hero-visual">
-        <div class="phone"><img src="img/6-home.webp" width="540" height="1146" alt="LogiCubed home screen with the daily challenge, mock test, speed round and the Arrangement Island chapters" loading="eager"></div>
-        <div class="phone"><img src="img/4-wrong.webp" width="540" height="1146" alt="A wrong answer with a Step through my mistake button" loading="eager"></div>
+        <div class="loopcard" aria-hidden="true"><video muted loop playsinline preload="none" width="720" height="900" poster="/loops/logicubed-poster.webp" data-src="/loops/logicubed.mp4"></video></div>
         <a class="qr" href="https://groundlearn.com/get/logicubed/"><img src="img/qr-get.svg" width="92" height="92" alt="QR code: scan to download LogiCubed on iPhone or Android">Scan to download on iPhone or Android</a>
       </div>
     </div>
@@ -180,5 +179,6 @@
   </div>
 </footer>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4d9a89c8f06e40f4a2c14a1a95d9450d"}'></script>
+<script defer src="/loop.js"></script>
 </body>
 </html>
