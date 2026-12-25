@@ -43,6 +43,7 @@ fs.rmSync(tmp); fs.rmSync(path.join(here, '.entry.ts'));
 
 const ORIGIN = 'https://logicubed.groundlearn.com';
 const IOS = 'https://apps.apple.com/app/id6840308295';
+const PLAY = 'https://play.google.com/store/apps/details?id=com.logicubed.app&amp;referrer=utm_source%3Dlogicubed-site%26utm_medium%3Dpractice';
 const NEEDS_FIGURE = /shown|this net|the figure|diagram|which number marks|in the figure/i;
 const readsAsText = (q) => !NEEDS_FIGURE.test(q.stem) && q.options.every((o) => o.visual == null);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -101,7 +102,7 @@ ${ld ? `<script type="application/ld+json">\n${JSON.stringify(ld)}\n</script>\n`
     <nav class="nav" aria-label="Main">
       <a href="/practice/">Free practice</a>
       <a href="/#worlds" class="xl">Chapters</a>
-      <a href="${IOS}" class="keep">Download</a>
+      <a href="https://groundlearn.com/get/logicubed/" class="keep">Download</a>
       <a href="https://groundlearn.com/" class="keep gl">By GroundLearn</a>
     </nav>
   </div>
@@ -132,8 +133,7 @@ ${scripts}<script defer src="https://static.cloudflareinsights.com/beacon.min.js
 const appCta = (title) => `<section class="cta">
   <h2>See it, don't just read it</h2>
   <p>In the LogiCubed app, ${esc(title)} is a scene you can touch, and a wrong answer replays your own path so you can see where it split. Free, with no account.</p>
-  <p class="btns"><a class="btn btn-sun" href="${IOS}">Download on the App Store</a></p>
-  <p class="small">The Android app is in testing and coming soon to Google Play.</p>
+  <p class="btns"><a class="btn btn-sun" href="${IOS}">Download on the App Store</a> <a class="btn btn-sun" href="${PLAY}">Get it on Google Play</a></p>
 </section>`;
 
 const chapters = WORLDS.flatMap((w) => w.chapters.map((c) => ({ ...c, world: w.id })));

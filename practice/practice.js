@@ -3,7 +3,8 @@
 // chapter + seed + difficulty here is the same question as in the app.
 (function () {
   'use strict';
-  var IOS = 'https://apps.apple.com/app/id6840308295';
+  // Sends iPhone to the App Store, Android to Google Play and desktops to the home page.
+  var GET = 'https://groundlearn.com/get/logicubed/';
   var LEVELS = [
     // The app's three levels, at the difficulty each one opens at (src/engine/core/levels.ts).
     { d: 1, name: 'Basics' },
@@ -187,7 +188,7 @@
       root.appendChild(el('p', { class: 'lede', text: 'It needs the pictures, so open it in the LogiCubed app.' }));
       root.appendChild(el('p', { class: 'btns' }, [
         el('a', { class: 'btn btn-sun', href: appHref, text: 'Open in LogiCubed' }),
-        el('a', { class: 'btn btn-line', href: IOS, text: 'Get it on the App Store' }),
+        el('a', { class: 'btn btn-line', href: GET, text: 'Get the app' }),
       ]));
       return;
     }
@@ -201,11 +202,10 @@
     root.appendChild(after);
     var btns = el('p', { class: 'btns' }, [
       el('a', { class: 'btn btn-sun', href: appHref, text: 'Open in LogiCubed' }),
-      el('a', { class: 'btn btn-line', href: IOS, text: 'Get it on the App Store' }),
+      el('a', { class: 'btn btn-line', href: GET, text: 'Get the app' }),
       el('a', { class: 'btn btn-line', href: '/practice/' + chapter + '/', text: 'More ' + meta.title + ' practice' }),
     ]);
     root.appendChild(btns);
-    root.appendChild(el('p', { class: 'small', text: 'The Android app is coming soon to Google Play.' }));
   }
 
   document.querySelectorAll('[data-practice]').forEach(practice);
