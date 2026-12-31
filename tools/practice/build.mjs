@@ -42,8 +42,8 @@ const { GENERATORS, WORLDS, TRICKS, CHAPTER_TRICKS, HOOKS } = await import(pathT
 fs.rmSync(tmp); fs.rmSync(path.join(here, '.entry.ts'));
 
 const ORIGIN = 'https://logicubed.groundlearn.com';
-const IOS = 'https://apps.apple.com/app/id6840308295';
-const PLAY = 'https://play.google.com/store/apps/details?id=com.logicubed.app&amp;referrer=utm_source%3Dlogicubed-site%26utm_medium%3Dpractice';
+const IOS = 'https://apps.apple.com/app/apple-store/id6840308295?pt=129851090&amp;ct=website&amp;mt=8';
+const PLAY = 'https://play.google.com/store/apps/details?id=com.logicubed.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dpractice';
 const NEEDS_FIGURE = /shown|this net|the figure|diagram|which number marks|in the figure/i;
 const readsAsText = (q) => !NEEDS_FIGURE.test(q.stem) && q.options.every((o) => o.visual == null);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
